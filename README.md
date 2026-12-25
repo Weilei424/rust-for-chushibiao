@@ -1,2 +1,33 @@
-# rust-for-chushibiao
-先帝创业未半，而 Rust 已成。Rewriting 《出师表》 in Rust, because everything should be rewritten in Rust.
+# 出师表.rs 🦀
+
+> 先帝创业未半，而 Rust 已成。
+
+把诸葛亮《前出师表》重写为 Rust。
+
+**不是把原文放进注释或字符串，而是用 Rust 的控制流、模式匹配、借用和所有权表达原文。**
+
+[阅读完整《出师表.rs》](./出师表.rs)
+
+```rust
+for _ in 0..3 {
+    先帝.猥自枉屈();
+    先帝.顾(&臣);
+}
+
+先帝.知臣谨慎(&臣);
+let 大事 = 先帝.临崩托孤();
+```
+
+草庐三顾，皆为借用；白帝托孤，转移所有权。
+
+## 编译
+
+```bash
+cargo check
+```
+
+全文集中在 [`出师表.rs`](./出师表.rs)；[`Cargo.toml`](./Cargo.toml) 仅用于让它成为可编译的 Rust 项目。无外部依赖。
+
+---
+
+临表涕零，不知所言。
