@@ -1,0 +1,10 @@
+[package]
+name = "rust-for-chushibiao"
+version = "0.1.0"
+edition = "2021"
+description = "先帝创业未半，而 Rust 已成。"
+
+[lib]
+path = "出师表.rs"
+
+[dependencies]
